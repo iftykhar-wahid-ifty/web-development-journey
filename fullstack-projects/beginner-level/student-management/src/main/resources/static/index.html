@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Student Management System</h1>
+        <p>Manage your student records easily.</p>
+    </header>
+
+    <section class="form-section">
+        <h2 id="formTitle">Add New Student</h2>
+
+        <form id="studentForm">
+            <input type="text" id="fullName" placeholder="Full Name" required>
+            <input type="text" id="studentId" placeholder="Student ID" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="department" placeholder="Department" required>
+            <input type="text" id="semester" placeholder="Semester" required>
+
+            <div class="form-buttons">
+                <button type="submit" id="submitButton">Add Student</button>
+                <button type="button" id="cancelButton" class="cancel-btn" style="display: none;">
+                    Cancel Edit
+                </button>
+            </div>
+        </form>
+    </section>
+
+    <section class="student-section">
+        <h2>Student Records</h2>
+
+        <input type="text" id="searchInput"
+               placeholder="Search by name or student ID">
+
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Full Name</th>
+                <th>Student ID</th>
+                <th>Email</th>
+                <th>Department</th>
+                <th>Semester</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+
+            <tbody id="studentTableBody">
+            </tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="/script.js"></script>
+</body>
+</html>
