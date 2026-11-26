@@ -386,3 +386,9 @@ Potential improvements for later versions:
 
 **Project status:** Backend CRUD implementation completed; frontend and
 remaining features are under development.
+
+## Screenshots
+
+### Main Interface
+
+![Student Management System - Main Interface](screenshots/main-interface.png)
